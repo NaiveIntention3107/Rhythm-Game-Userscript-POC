@@ -1,4 +1,4 @@
-I’ve been developing a Tampermonkey userscript for streaming video that turns any video into a real-time rhythm game. Unlike pre-rendered "Cock Hero" videos, this generates notes on the fly using the Web Audio API. 
+I’ve been developing a Tampermonkey userscript for streaming video that turns any video into a real-time rhythm game. Unlike pre-rendered "Beat Hero" videos, this generates notes on the fly using the Web Audio API. 
 
 I’ve hit a technical ceiling regarding browser rendering and "ghosting" artifacts, so I’m sharing the code in hopes that someone with better JS/Canvas skills can optimize it and improve on what I have made.
 
